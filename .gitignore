@@ -1,0 +1,29 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Data & models (too big / not ours to redistribute) ---
+# Ignore ALL dataset contents (including the Kaggle asl_alphabet_* folders and
+# your own webcam captures), but keep the empty folder structure via .gitkeep.
+data/*
+!data/train/
+!data/webcam/
+!data/features/
+data/train/*
+data/webcam/*
+data/features/*
+models/*
+!**/.gitkeep
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

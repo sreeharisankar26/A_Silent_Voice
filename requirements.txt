@@ -1,0 +1,30 @@
+# SignSpeak dependencies
+# Install into a virtual environment:  pip install -r requirements.txt
+#
+# Versions are pinned loosely (>=) so you get recent, compatible builds.
+# If any install is painful, tell me and we'll adjust.
+
+# --- Deep learning: the backbone (DINOv3) runs on PyTorch ---
+torch>=2.2            # tensor engine + neural nets; runs DINOv3
+torchvision>=0.17     # image transforms + the MobileNet/ResNet fallback backbone
+
+# --- Loading DINOv3 (a pretrained model) from Hugging Face ---
+transformers>=4.56    # DINOv3 support landed in recent transformers; keep this new
+huggingface-hub>=0.23 # downloads the model weights from the Hub (DINOv3 needs login)
+pillow>=10.0          # opens image files so we can feed them to the model
+
+# --- The classifier head + honest evaluation ---
+scikit-learn>=1.4     # logistic regression / MLP, confusion matrix, precision/recall
+joblib>=1.3           # saves/loads the trained classifier to disk
+numpy>=1.26           # arrays; we cache DINOv3 feature vectors as .npy files
+
+# --- Webcam capture + live demo ---
+opencv-python>=4.9    # reads the webcam, draws boxes/text on frames
+
+# --- Serving the model ---
+fastapi>=0.110        # the /predict web endpoint
+uvicorn>=0.29         # the server that actually runs FastAPI
+python-multipart>=0.0.9  # lets FastAPI receive uploaded image files
+
+# --- Plots: confusion matrix, attention overlays ---
+matplotlib>=3.8
