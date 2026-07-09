@@ -22,6 +22,11 @@ data/features/*
 models/*
 !**/.gitkeep
 
+# --- downloaded model weights + debug previews ---
+hand_landmarker.task
+crops_preview/
+dinov3-vits16/
+
 # --- OS / editor cruft ---
 .DS_Store
 Thumbs.db
