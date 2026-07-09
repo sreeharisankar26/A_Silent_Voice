@@ -135,7 +135,7 @@ The takeaway: with a clean, pose-matched test set, the bottleneck isn't training
 data volume or classifier capacity (99.5% in-domain proves the features separate
 the classes) — it's the intrinsic ambiguity of static fingerspelling.
 
-## What I learned (interview talking points)
+## What I learned
 
 - **Self-supervised learning / DINOv3** — learned from ~1.7B unlabeled images, so
   its features are general-purpose.
